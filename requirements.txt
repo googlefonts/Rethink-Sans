@@ -58,7 +58,7 @@ h11==0.16.0
 hyperglot==0.4.2
 idna==3.4
 importlib-resources==5.10.0
-Jinja2==3.1.2
+Jinja2==3.1.6
 kurbopy==0.8.32
 lxml==6.0.1
 MarkupSafe==2.1.1
