@@ -140,5 +140,5 @@ websocket-client==1.8.0
 wrapt==1.14.1
 wsproto==1.2.0
 youseedee==0.5.3
-zipp==3.11.0
+zipp==3.19.1
 zopfli==0.2.2
